@@ -1,0 +1,122 @@
+[
+  {
+    "id": "yt_1",
+    "title": "Cómo editar videos rápido en el móvil",
+    "thumbnail": "https://i.ytimg.com/vi/aqz-KE-bpKQ/hqdefault.jpg",
+    "likes": 12500,
+    "hashtags": ["#edicion", "#tips", "#mobile"],
+    "platform": "YouTube Shorts",
+    "country": "ES",
+    "language": "es",
+    "trend": 92,
+    "videoUrl": "https://www.youtube.com/embed/aqz-KE-bpKQ"
+  },
+  {
+    "id": "tt_1",
+    "title": "Hack de productividad en 30 segundos",
+    "thumbnail": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=800",
+    "likes": 9800,
+    "hashtags": ["#productividad", "#hack"],
+    "platform": "TikTok",
+    "country": "MX",
+    "language": "es",
+    "trend": 88,
+    "videoUrl": "https://www.tiktok.com/@scout2015/video/6718335390845095173"
+  },
+  {
+    "id": "reel_1",
+    "title": "Receta rápida: pasta cremosa en 10 min",
+    "thumbnail": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800",
+    "likes": 15600,
+    "hashtags": ["#food", "#recetas", "#rapido"],
+    "platform": "Instagram Reels",
+    "country": "AR",
+    "language": "es",
+    "trend": 95,
+    "videoUrl": "https://www.instagram.com/reel/Ca6m3x3/"
+  },
+  {
+    "id": "fb_1",
+    "title": "Entrenamiento HIIT sin equipo",
+    "thumbnail": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800",
+    "likes": 7300,
+    "hashtags": ["#fitness", "#hiit"],
+    "platform": "Facebook Reels",
+    "country": "CO",
+    "language": "es",
+    "trend": 80,
+    "videoUrl": "https://www.facebook.com/watch/?v=10153231379946729"
+  },
+  {
+    "id": "yt_2",
+    "title": "Top 5 apps de IA para 2025",
+    "thumbnail": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
+    "likes": 50200,
+    "hashtags": ["#IA", "#apps", "#2025"],
+    "platform": "YouTube Shorts",
+    "country": "US",
+    "language": "en",
+    "trend": 99,
+    "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  {
+    "id": "tt_2",
+    "title": "Transición de edición increíble",
+    "thumbnail": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=800",
+    "likes": 19400,
+    "hashtags": ["#tiktok", "#transition"],
+    "platform": "TikTok",
+    "country": "ES",
+    "language": "es",
+    "trend": 90,
+    "videoUrl": "https://www.tiktok.com/@charlidamelio/video/688259362"
+  },
+  {
+    "id": "reel_2",
+    "title": "Minimal desk setup tour",
+    "thumbnail": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800",
+    "likes": 22300,
+    "hashtags": ["#desksetup", "#minimal", "#aesthetic"],
+    "platform": "Instagram Reels",
+    "country": "US",
+    "language": "en",
+    "trend": 93,
+    "videoUrl": "https://www.instagram.com/reel/Cbxyz987/"
+  },
+  {
+    "id": "fb_2",
+    "title": "Cómo vender más con anuncios",
+    "thumbnail": "https://images.unsplash.com/photo-1556157382-97eda2d62296?w=800",
+    "likes": 8600,
+    "hashtags": ["#marketing", "#ads"],
+    "platform": "Facebook Reels",
+    "country": "MX",
+    "language": "es",
+    "trend": 84,
+    "videoUrl": "https://www.facebook.com/watch/?v=10153231379946729"
+  },
+  {
+    "id": "yt_3",
+    "title": "Build a React Native UI in minutes",
+    "thumbnail": "https://i.ytimg.com/vi/9bZkp7q19f0/hqdefault.jpg",
+    "likes": 41200,
+    "hashtags": ["#reactnative", "#ui"],
+    "platform": "YouTube Shorts",
+    "country": "GB",
+    "language": "en",
+    "trend": 97,
+    "videoUrl": "https://www.youtube.com/embed/9bZkp7q19f0"
+  },
+  {
+    "id": "tt_3",
+    "title": "Organiza tu día con este método",
+    "thumbnail": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800",
+    "likes": 13400,
+    "hashtags": ["#productividad", "#organizacion"],
+    "platform": "TikTok",
+    "country": "PE",
+    "language": "es",
+    "trend": 86,
+    "videoUrl": "https://www.tiktok.com/@user/video/1234567890"
+  }
+]
